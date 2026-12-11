@@ -2,6 +2,9 @@
 
 *Grounded in Videos `#13`, `#14`, `#25`–`#29`.*
 
+> **Evidence note:** Items tagged `#NN` are what creators in the research library teach (see `../research/01_Research_Findings.md`). They are practitioner guidance, not tested on Travifai. Numbers are creators' own claims. Untagged items are the skill's working assumptions.
+> Software names, shortcuts and settings below (Premiere-style shortcuts, CapCut, Canva) come from the videos. Translate them to whatever editor Travifai's team uses (ask once if it matters, otherwise describe the action in tool-neutral terms).
+
 Every Reel/Short script produced by this skill must include scene-by-scene editing directions implementing these verified retention rules.
 
 ---
@@ -43,3 +46,14 @@ Audio carries higher retention weight than video polish (`#26`, `#28`):
    - Vary consecutive whooshes/pops slightly (pitch/filter `#27`) so repeats don't sound robotic.
    - Layer subtle ambient travel audio (waves, train chime, café murmur, luggage click `#26`, `#28`, `#37`) beneath VO for immersion.
 4. **Licensing & QC (`#25`, `#27`):** Recommend only platform-safe / royalty-free audio libraries (YouTube Audio Library, Pixabay, licensed platform sounds) and verify final mix on **smartphone speakers**, not just headphones.
+
+---
+
+## 5. Output Format: Editing or Retention Critique (standalone)
+Use when the user has an existing script, rough cut or Reel to improve. Diagnose before rewriting.
+
+1. **What I can and can't judge** from what was supplied (script text only vs. footage vs. analytics). Don't comment on visuals you were not shown.
+2. **Diagnosis**, in priority order, each tied to a specific line, timestamp or scene: first 3 seconds (clarity, delay, alignment), seconds 4–15 (proof vs. promise), pacing and pattern breaks, audio, captions and safe zones, CTA.
+3. **Fixes**: for each problem, the exact replacement (new line, new cut point, new overlay, zoom or sound change with timing). Prefer the three highest-impact fixes over twenty.
+4. **Revised version** as a scene table (see `storytelling-and-scripting.md` section 4). If the request was "improve this script", return the full revised script, using slots where a fact is needed. If it was a critique or diagnosis only, return the weakest section (usually the hook and first 15 seconds).
+5. **What to measure** after posting (retention at 3s and through the body, shares or saves according to objective) and one variable to test next.

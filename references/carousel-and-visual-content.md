@@ -2,6 +2,8 @@
 
 *Grounded in Videos `#20`, `#26`, `#37`, `#39`, `#40`, `#47`, `#48`.*
 
+> **Evidence note:** Items tagged `#NN` are what creators in the research library teach (see `../research/01_Research_Findings.md`). They are practitioner guidance, not tested on Travifai. Numbers are creators' own claims. Untagged items are the skill's working assumptions.
+
 ---
 
 ## 1. Instagram Carousel Specifications & Visual Hierarchy (`#47`, `#48`)
@@ -13,7 +15,7 @@
   - Eliminate single-word **orphan lines** by adjusting box width or phrasing (`#47`).
   - Keep clear typographic hierarchy (Headline > Subhead > Body) and strong contrast (`#26`, `#47`).
 - **Anti-Boredom Slide Continuity (`#47`, `#48`):**
-  - Include persistent edge markers (handle `@travifai`, small topic reminder, and subtle swipe arrow—**remove the swipe arrow on the final CTA slide** `#47`).
+  - Include persistent edge markers (handle `[HANDLE]`, small topic reminder, and subtle swipe arrow—**remove the swipe arrow on the final CTA slide** `#47`).
   - **Vary layouts/colors slide-to-slide** (two-box comparisons, numbered badges, photo overlays, dark-on-light callout cards) so consecutive slides look distinct while staying on-brand (`#47`).
   - **Seam-Bridging Continuity:** Peek a cutout across slide 1→2 (`#47`) or span route lines, tickets, and framed travel photos (`Magic Capture + white border` `#48`) across column seams so viewers physically feel compelled to swipe.
 
@@ -44,3 +46,22 @@ Static single-image posts work best for crisp **Checklists, Honest Comparisons, 
 - **Supporting Copy (on-image):** Maximum `1–2` short scannable lines or a clean 2-column comparison (`Do This` vs. `Skip This`).
 - **Visual Direction:** Authentic destination/traveler photography (never AI-faked places `#40`) with clean negative space behind text + clear color contrast (`#26`).
 - **Caption & CTA:** Front-load Social SEO keywords in lines 1–2 (above `"more"` `#39`), add practical context, and close with ONE CTA (*Save*, *Share with travel partner*, or *Comment keyword*).
+
+---
+
+## 4. Output Formats
+
+### Carousel (default 1080×1350; slide count as requested, default 7–10)
+- **Topic · Pillar · Objective and KPI** (saves for utility, shares for emotion) · **Primary search phrase**
+- **Cover:** headline (grid-safe, one interpretation) + subhead + visual note
+- **Per slide:** *Copy* (short, mobile-readable, no orphan words) · *Visual and layout* (change layout between slides; say what changes) · *Alt text* (descriptive, includes the search phrase naturally)
+- **Final slide:** one CTA with its "because"; no swipe arrow
+- **Caption:** search phrase and hook in lines 1–2, context, CTA
+- **Verify list** for any slot-based fact (prices, fees, times)
+A carousel must give the reader something usable on the slides themselves. Do not make the cover promise something the later slides only hint at.
+
+### Static post
+Headline (3–6 words), one or two lines of supporting copy or a two-column comparison, visual direction (real photography, negative space for text), caption (keyword lines 1–2), single CTA.
+
+### Story sequence (3–4 frames)
+Frame 1 prompt or poll (an easy first commitment) → Frame 2 value or proof (behind-the-scenes, quick tip, consented guest recap) → Frame 3 action (question sticker, or a link sticker with a verified URL and a stated reason). Use link stickers only with a confirmed URL; otherwise `[VERIFY URL]`.

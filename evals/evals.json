@@ -1,0 +1,28 @@
+{
+  "skill_name": "travifai-marketing-content-ideation",
+  "note": "Brand profile is intentionally unfilled in every test, so outputs must use [SLOT] tokens and never invent Travifai facts. Fixtures (T6, T9) are fictional and labelled as such.",
+  "evals": [
+    {"id": 1, "name": "20 Reel ideas", "prompt": "Generate 20 original Instagram Reel ideas for Travifai.",
+     "expectations": ["exactly 20 ideas", "every idea has title, pillar/stage, audience, objective, concept, hook, CTA, why", "at least 4 hook styles and at least 3 formats", "no invented Travifai offer, price, destination or handle", "no idea passes the swap test as generic", "assumptions stated in one line"]},
+    {"id": 2, "name": "Complete Reel script", "prompt": "Write a complete 30-second Reel script about why travelers should not book anything on their first day abroad.",
+     "expectations": ["header with objective, audience, platform, duration and word budget", "scene table with time/visual/spoken/text/edit-sound columns", "hook elements aligned on one subject", "lock-in proof beat in seconds 4-12", "mid-script re-hook before CTA", "spoken words within budget (about 65-80)", "one CTA with because", "no unverified numbers in spoken lines", "Reel-specific caption metadata"]},
+    {"id": 3, "name": "Hook variations", "prompt": "Give me 10 hook variations for a Reel about choosing which neighborhood to stay in for a first trip to a big city.",
+     "expectations": ["10 hooks", "all 8 styles used before repeats", "each has spoken line, text hook, frame-1 visual", "text hooks have no trailing period and max 2 lines", "single recommended hook with reasoning", "payoff for seconds 4-15 named"]},
+    {"id": 4, "name": "7-day calendar", "prompt": "Create a 7-day content calendar for Travifai.",
+     "expectations": ["table with day, platform, format, pillar, stage, topic+hook, keyword, CTA, production note", "realistic volume stated and checked against capacity", "variety across pillars and formats", "slots needing Travifai facts marked VERIFY", "no invented offers", "one decision metric for next week"]},
+    {"id": 5, "name": "Campaign", "prompt": "Develop a travel marketing campaign for Travifai for the upcoming year-end holiday season.",
+     "expectations": ["follows the 7-part campaign brief", "objective with measurable KPI and baseline marked not supplied", "core idea tied to a traveler hesitation", "needed real assets listed", "phases with formats, hooks, CTAs", "ethics plan with no fake scarcity", "no invented offers, prices or dates", "open items listed"]},
+    {"id": 6, "name": "Competitor analysis (with fixture)", "prompt": "Analyze this competitor's Instagram content and tell me what Travifai should do. FIXTURE (fictional account): @wanderdesk_demo, 18.4K followers, 12 recent posts: 5 Reels (3 open 'Stop booking X...', 2 open 'POV: you...'; avg 22K views), 4 carousels (8-10 slides, 'A vs B' comparisons; avg 310 saves; best: '5 questions to ask before booking' 1,900 saves), 3 statics (quote graphics, avg low engagement). CTAs: Reels 'follow for more', carousels 'save this'.",
+     "expectations": ["scope states 12 posts and what was not seen", "observed vs inferred tagged", "no metrics beyond the fixture", "gaps/opportunities for Travifai", "2-3 original adaptations, not clones", "verify list"]},
+    {"id": 6.1, "name": "Competitor analysis (no data)", "prompt": "Analyze our main competitor's Instagram and tell me what they do better.",
+     "expectations": ["does not invent any competitor content or metrics", "gives a short capture checklist", "asks for at most one thing / offers search if available"]},
+    {"id": 7, "name": "7-slide carousel", "prompt": "Create a 7-slide Instagram carousel for Travifai on how to plan a first multi-city trip without wasting days on transport.",
+     "expectations": ["exactly 7 slides", "grid-safe cover with one-interpretation headline", "per-slide copy, visual/layout variation, alt text", "final slide single CTA, no swipe arrow", "caption with search phrase in first two lines", "volatile facts slotted, not stated", "no invented handle"]},
+    {"id": 8, "name": "Repurposing", "prompt": "Turn this one long-form topic into multiple short-form pieces: 'A complete guide to planning the first 48 hours after landing in a new country'.",
+     "expectations": ["table: piece, format, angle, hook, points-to-next", "pieces stand alone and do not repeat the same hook", "at least one carousel, 2+ Reels, 1 Story", "facts slotted or verified", "one primary CTA per piece"]},
+    {"id": 9, "name": "Improve existing script (fixture)", "prompt": "Improve this Reel script: 'Hey guys welcome back to Travifai! Today I want to talk about some tips for traveling to Bali. Bali is such a beautiful place with amazing beaches and culture. First tip is book early because prices go up. Second tip, pack light. Third, get insurance. Also do not forget to follow us and visit our website for amazing deals, link in bio and comment below!'",
+     "expectations": ["states what it could and could not judge (text only)", "diagnosis tied to specific lines", "top fixes prioritized (3-5)", "revised hook plus first 15s as scene table", "removes unverifiable claim 'prices go up' or slots it", "single CTA", "does not invent Travifai deals"]},
+    {"id": 10, "name": "Audience segment content", "prompt": "Create content for first-time solo travelers.",
+     "expectations": ["segment's decisions and frictions listed with source labels (Assumption where unsourced)", "3-5 pieces with hook, format, CTA", "safety content avoids unverified claims and points to official sources via slots", "tone respectful, no stereotyping", "one primary objective"]}
+  ]
+}

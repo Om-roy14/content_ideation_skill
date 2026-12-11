@@ -2,6 +2,8 @@
 
 *Grounded in Videos `#08`, `#14`, `#16`–`#19`, `#29`, `#34`, `#36`, `#37`.*
 
+> **Evidence note:** Items tagged `#NN` are what creators in the research library teach (see `../research/01_Research_Findings.md`). They are practitioner guidance, not tested on Travifai. Numbers are creators' own claims. Untagged items are the skill's working assumptions.
+
 ## 1. Choosing the Right Scripting Mode (`#16`, `#17`, `#19`)
 Do not force one rigid script style onto every Reel or Short:
 
@@ -26,9 +28,9 @@ Turns dry travel lists ("3 packing tips", "4 airport hacks") into memorable huma
 ### Framework 2: GICGC / GC-CTA with Mid-Script Re-Hook (`#19`)
 Prevents post-tip viewer drop-off right before your CTA:
 1. **Hook (`0–3s`):** Contrast or pain opener.
-2. **Body (`3–22s`):** Deliver the promised steps/story cleanly (`3–5` punchy beats; never stall `#19`).
-3. **Re-Hook Bridge (`22–26s`):** Use a `but / now here's the catch` pivot (`#08`, `#19`) (*"Booking the right neighborhood solves half the trip—but if you get your day-by-day order wrong, you'll still burn hours in transit."*).
-4. **Single CTA (`26–30s`):** One clear action with a **"because" reason** (`#14`, `#31`) (*"Comment 'ROUTE' and we'll DM the exact walking map so you don't waste Day 1 figuring out buses."*).
+2. **Body (about `3–22s` in a 30s video, scale for other lengths):** Deliver the promised steps/story cleanly (`3–5` punchy beats; never stall `#19`).
+3. **Re-Hook Bridge (roughly the last quarter before the CTA; about `22–26s` in a 30s video):** Use a `but / now here's the catch` pivot (`#08`, `#19`) (*"Booking the right neighborhood solves half the trip—but if you get your day-by-day order wrong, you'll still burn hours in transit."*).
+4. **Single CTA (final 3–5s):** One clear action with a **"because" reason** (`#14`, `#31`) (*"Save this before you book, so Day 1 isn't spent figuring out buses."* Use a comment-keyword DM CTA only if the brand profile confirms a working DM route.).
 
 ### Framework 3: 6 Checkpoints Persuasion Arc (`#08`)
 Best for `30–60s` consideration and booking-oriented Reels:
@@ -54,3 +56,31 @@ For any scripted shoot, specify:
   - *Consideration / Saves:* Save (`"Save this before you book [Destination]"`).
   - *Lead Capture / Bookings:* Comment keyword for DM automation (`#15`, `#37`, `#39`) or click dedicated UTM link.
 - **Always attach a rational/emotional "Because" (`#14`, `#31`):** Explain what the viewer gets immediately after acting.
+
+---
+
+## 4. Output Format: Complete Reel / Short Script (Module D)
+Use for "write the script", "full Reel", "script for [topic]". Shorter asks (a hook, an outline) get the smaller output they asked for.
+
+**Header block**
+- **Objective + KPI** (e.g. Awareness → Shares) · **Audience** · **Platform** (Reel or Short; they differ) · **Duration and word budget** (about 2.5 spoken words per second as a starting guide; confirm by reading aloud)
+- **Assumptions / Verify before publishing** (slots used, facts needing a source)
+
+**Hook (0–3s):** spoken line, 2-line text hook (no trailing period), Frame-1 visual. All three point at one subject and one question.
+
+**Scene table** (replaces separate visual/voiceover/text/editing sections, so nothing is written twice):
+
+| Time | Visual / shot | Spoken line (verbatim) | On-screen text | Edit + sound |
+|---|---|---|---|---|
+
+Rows must cover: the hook, a **Lock-In** proof beat in seconds 4–12 (map, real clip, step shown), body beats, a mid-script **Re-Hook** before the CTA, and the CTA. Every spoken noun (place, price, step) gets a matching visual. Put pattern breaks every 5–10s in the Edit column.
+
+**Audio:** music mood and headroom under voiceover, specific SFX, ambient sound options. Flag licensing.
+
+**Caption and metadata**
+- *Instagram Reel:* keyword and hook in caption lines 1–2, concise context, location tag.
+- *YouTube Short:* short non-wrapping title (about 30–40 characters, `#14`), search-friendly description, optional pinned comment. Never use a "DM us" CTA on Shorts.
+
+**CTA:** one action plus its "because". **Why it should work:** two or three lines, tagged Research or Assumption.
+
+If the user asked only for a story treatment, give: *Flat tip → chosen arc and why → narrative beats*. When combined with a script, give a three-line header (flat tip, arc, rationale) and let the scene table carry the beats.

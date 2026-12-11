@@ -1,10 +1,12 @@
 # Hooks & First-15-Second Retention Reference
 
-*Grounded in Videos `#01`–`#15`, `#29`, `#39`.*
+*Grounded in Videos `#01`–`#15`, `#29`, `#39`, `#55`.*
+
+> **Evidence note:** Items tagged `#NN` are what creators in the research library teach (see `../research/01_Research_Findings.md`). They are practitioner guidance, not tested on Travifai. Numbers are creators' own claims. Untagged items are the skill's working assumptions.
 
 ## 1. Core Mechanics: Freeze Point & Lock-In Zone
-- **0–0.5s Entry (`#13`, `#29`):** First spoken word starts at `<0.5s`. Zero *"Hey guys"*, zero logo animations, zero 3s music intros. Word-1 captions active immediately (`60%+` watch muted).
-- **0–3s Freeze Point (`#07`, `#14`):** Answer two unconscious questions instantly: *(1) What is this about?* *(2) What do I get if I keep watching?* Target `70%+` 3-second retention / VVSA (`#13`, `#39`).
+- **0–0.5s Entry (`#13`, `#29`):** First spoken word starts at `<0.5s` (creator-recommended target, `#13`). Zero *"Hey guys"*, zero logo animations, zero 3s music intros. Word-1 captions active immediately (`#13` claims 60%+ of mobile viewers watch muted; treat as a creator claim).
+- **0–3s Freeze Point (`#07`, `#14`):** Answer two unconscious questions instantly: *(1) What is this about?* *(2) What do I get if I keep watching?* `#13` cites a Viewed-vs-Swiped-Away (VVSA) target of 70–75%+ for **YouTube Shorts**. Instagram does not report the same metric, so for Reels compare against Travifai's own earlier posts rather than that number.
 - **Visual → Audio → Visual Sandwich (`#02`, `#04`):** Frame 1 Key Visual, 2-line Text Hook, and Spoken Hook must lock onto **one subject** and plant **one single question**.
 - **4–15s Lock-In Zone (`#07`, `#01`):** Deliver the first concrete hit of value or visual proof (`Compress Speed to Value`) within 4 seconds so viewers confirm there is no bait-and-switch.
 
@@ -64,3 +66,22 @@ Before approving any hook, verify:
 2. **Zero Confusion:** Is it 6th-grade reading level, active voice, and passes the **Isolation Test** (only 1 possible meaning)?
 3. **Zero Irrelevance:** Does it speak to `"you/your"` or an unmistakable traveler pain/desire?
 4. **Zero Disinterest:** Is there clear stated or implied **A vs. B contrast**?
+
+**Post-Publish Retention Diagnostic (`#13`, `#55`):** Check video retention after every publish. An early drop-off in seconds `0–3` or `0–10` tells the algorithm not to distribute the video further and diagnoses a **Hook, Pacing, or Topic-Mismatch** flaw—isolate and re-test one hook variable on the same B-roll (`#15`, `#38`) rather than abandoning the topic.
+
+---
+
+## 6. Output Format: Hook Requests (Module E)
+Use when the user asks for hooks, openers or variations. Do not turn a hook request into a full script.
+
+1. **One line of framing:** topic, audience, platform, objective (mark any as *Assumption*).
+2. **Hook set:** distinct options across the 8 styles in section 3. If more than 8 are requested, cover all 8 styles once, then expand with Formula A (3-Step Contrast), Formula C (C.A.V.) or genuinely different sub-angles. Each hook gives:
+   - **Spoken line** (what is said at 0:00)
+   - **Text hook** (2 lines max, no trailing period)
+   - **Frame-1 visual** (what the viewer sees first)
+   - **Style tag** and, where useful, the mechanism in a few words
+3. **Recommendation:** pick the single best hook for the stated objective and audience. Explain why in terms of topic clarity, A-vs-B contrast, visual fit and funnel intent.
+4. **Honesty check:** name what the video must deliver in seconds 4–15 for each shortlisted hook to be non-misleading.
+5. **Test suggestion (optional):** which one variable to change when A/B testing on identical footage.
+
+Spoken lines that rely on a number, price or fact the brand has not supplied use a `[SLOT]` token.
